@@ -14,7 +14,7 @@ export interface LoadConfig {
     onBatch?: (batch: {
         timestamp: number; 
         rps: number;
-        p95Ms: number;
+    p95Ms: number;
         errors: number
     }) => void;
 }
@@ -72,7 +72,7 @@ export async function runLoadTest(config: LoadConfig): Promise<LoadTestSummary> 
     
     try {
         await Promise.all(Array.from({ length: config.concurrency }, () => worker()));
-    } catch (error) {
+    } finally {
         clearInterval(ticker);
     }
 
