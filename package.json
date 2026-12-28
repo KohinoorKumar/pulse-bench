@@ -1,0 +1,12 @@
+{
+  "name": "pulse-bench",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:server": "npm --workspace=apps/server run dev",
+    "dev:web": "npm --workspace=apps/web run dev",
+    "cli": "npm --workspace=apps/cli run start --"
+  }
+}

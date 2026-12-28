@@ -1,0 +1,42 @@
+# Dependencies (installed cleanly inside the container)
+node_modules
+**/node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build & TypeScript outputs
+dist
+**/dist
+build
+**/build
+.vite
+**/.vite
+*.tsbuildinfo
+
+# Environment & secrets (pass via docker-compose.yml instead)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+
+# Git & editor files
+.git
+.gitignore
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Docker & test artifacts
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+coverage
+**/coverage
